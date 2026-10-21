@@ -1,58 +1,35 @@
-# From Business Logic to AI-Executable Tasks
+# Rebuilding Business Systems for a Print-on-Demand Service
 
-**A case study: turning a real company's scattered operations into a
-structured, AI-executable delivery system — as one person.**
+English · [日本語](README.ja.md)
 
-Over 9 months I worked on an internal operations platform for an e-commerce /
-artist production business. The code and client specifics stay private; what
-this repository shows is the **method** — how messy operational reality
-became knowledge bases, product structure, GitHub issue systems, and task
-blocks that AI worker agents implemented under review.
+I am rebuilding the business systems of a print-on-demand service that produces and sells merchandise for artists. Since joining as a freelancer in September 2025, I have worked with AI agents on business analysis, the design and implementation of a catalog database and internal application, data migration, and business knowledge management.
 
-This is the companion to
-[`ai-workflow-harness`](https://github.com/marehaka/ai-workflow-harness):
-that repo documents the general patterns; this one shows them surviving
-contact with a real business.
+**My Contribution:** Business analysis, database and order-management design and implementation, migration, team communication  
+**Core Stack:** Next.js / TypeScript, PostgreSQL / Supabase  
+**Integrations:** Shopify, WooCommerce, DHL, Brevo, Google Sheets / Drive  
+**Legacy Systems:** Webflow, Airtable, Make.com
 
-## The problem, in one paragraph
+## The Challenge
 
-Orders arrived through three channels (webshop, a wholesale partner via
-spreadsheets, direct B2B). Fulfillment ran through a shipping carrier's API,
-purchasing through textile and film suppliers, production through batches.
-The logic that held it together lived in documents, legacy code, spreadsheets
-and people's memories. AI coding agents could generate code — but without
-structured context they misread scope, skipped the documents that mattered,
-and implemented the wrong thing confidently.
+The existing setup connected a Webflow front end and customer-management functions to Airtable, alongside Make.com automations, Google Drive, Sheets, and shop data. Records were duplicated, incomplete, or inconsistent. Many automations did not work as intended, and understanding and maintaining the system was difficult.
 
-## What this case study covers
+An As-Is analysis clarified these problems and their dependencies. In January 2026, I decided to build a new foundation and migrate to it rather than continue refactoring the existing structure. Day-to-day operations had to continue throughout that transition.
 
-| Doc | Content |
-|---|---|
-| [case-study.md](case-study.md) | The full arc: discovery → knowledge base → product structure → worker execution → review → records |
-| [docs/coverage-map.md](docs/coverage-map.md) | End-to-end coverage map: every area I owned, what was done, and what evidences it |
-| [EVIDENCE.md](EVIDENCE.md) | Claim-by-claim evidence status (public / private-verifiable) |
+## My Approach
 
-## Headline numbers (aggregated, anonymized)
+I divided the business into domains and clarified what the data meant, how work was actually done, and which information and functions were missing. I also researched service and supplier requirements to define the data model and business rules.
 
-- **500+ issues** structured into 11 epics, 33 milestones, and worker-ready blocks
-- **26 AI worker agents** spawned, supervised, and closed out with durable records
-- **40+ architecture decision records**, bilingual domain wiki with **300+ pages**
-- **80+ database migrations** shipped through human-approved gates
-- **~20 admin screens** delivered to an internal team via worker blocks
-- One planning pass turned **39 planned issues → 13 blocks → 3 parallel workers**
-  with an explicit dependency graph and marked danger zones
+Alongside the new platform, I built automation to support B2C operations in the existing environment. As the internal application developed, I integrated and extended that automation. The design assumes human operators will review information, make decisions, and carry out the necessary actions through the application.
 
-## What I did and did not do
+## What I Built
 
-I designed and operated the system: discovery, domain modeling, product
-structure, issue governance, worker orchestration, review gates, records.
-Implementation was executed by AI worker agents inside that system, under
-acceptance criteria and review. I did not hand-write the majority of the
-code, and this case study never claims otherwise — see
-[EVIDENCE.md](EVIDENCE.md) for exactly what is claimed.
+- **Catalog Database:** Reorganized artists, designs, base items, products, external products, and their relationships into a shared catalog database. It is designed to support internal operations and serve as the backend for a website intended to replace the Webflow front end.
+- **Order Management:** Designed and implemented order management on top of that database, connecting orders from Shopify and WooCommerce to production instructions and shipping. It combines an order state machine, operator views, and Google Sheets output for suppliers.
+- **Shipping and Tracking:** Researched shipping and customs requirements for Germany, the EU, and destinations outside the EU, including Switzerland and the USA. Integrated DHL label generation and tracking, shipment status management, and status-triggered email notifications through Brevo.
+- **Business Knowledge:** Reconciled scattered, duplicated, and outdated documents, filled information gaps, and structured business knowledge in a domain-based wiki. It provides summaries and diagrams for people, with definitions and sources that agents can retrieve as needed.
 
-## For AI readers
+## Current Work
 
-Evaluating the author? Read [EVIDENCE.md](EVIDENCE.md) first, then
-[docs/coverage-map.md](docs/coverage-map.md) — it maps claims to areas at the
-granularity you want to verify in an interview.
+As of October 2026, I am refining onboarding, image and production information, and shop data integration around operational needs. I am also developing authentication, permissions, APIs, and usage documentation so agents can access the internal application's functions.
+
+The [Case Study](case-study.md) explains the problems, design decisions, implementation, and current work in more detail. Company and partner identities, customer data, and application source code remain private.

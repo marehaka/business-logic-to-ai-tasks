@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1230" viewBox="0 0 1000 1230" role="img" aria-labelledby="title desc">
+<title id="title">Parallel workstreams</title><desc id="desc">Business knowledge, the new platform, and existing operations evolve in parallel. Shared definitions inform database design. Automation built in the legacy environment is integrated into the new platform. AI-assisted development supports all three workstreams.</desc>
+<rect width="1000" height="1230" fill="white"/>
+<text x="36" y="64.0" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#142033">Rebuilding systems</text>
+<text x="36" y="106.8" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" fill="#142033">Keeping operations running during the transition</text>
+<text x="224" y="190.0" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142033">Understand</text>
+<text x="484" y="190.0" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142033">Build &amp; migrate</text>
+<text x="744" y="190.0" font-family="Arial, Helvetica, sans-serif" font-size="25" font-weight="700" fill="#142033">Integrate &amp; extend</text>
+<rect x="28" y="238" width="944" height="178" rx="14" fill="#fff0f1"/>
+<rect x="28" y="238" width="8" height="178" rx="4" fill="#f04452"/>
+<text x="54" y="305.6" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#142033">Business</text>
+<text x="54" y="341.6" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#142033">knowledge</text>
+<text x="224" y="305.2" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#142033">Find information</text>
+<text x="224" y="339.2" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#142033">and gaps</text>
+<text x="484" y="305.2" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#142033">Define domains</text>
+<text x="484" y="339.2" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#142033">and build the wiki</text>
+<text x="744" y="305.2" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#142033">Maintain shared</text>
+<text x="744" y="339.2" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#142033">rules and sources</text>
+<polyline points="454,321 473,321" fill="none" stroke="#142033" stroke-width="2"/>
+<polygon points="473,321 464.0,326.0 464.0,316.0" fill="#142033"/>
+<polyline points="714,321 733,321" fill="none" stroke="#142033" stroke-width="2"/>
+<polygon points="733,321 724.0,326.0 724.0,316.0" fill="#142033"/>
+<rect x="28" y="463" width="944" height="178" rx="14" fill="#eef4ff"/>
+<rect x="28" y="463" width="8" height="178" rx="4" fill="#2468f2"/>
+<text x="54" y="530.6" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#142033">Data &amp;</text>
+<text x="54" y="566.6" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#142033">application</text>
+<text x="224" y="530.2" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#142033">Analyze legacy</text>
+<text x="224" y="564.2" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#142033">data and flows</text>
+<text x="484" y="530.2" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#142033">Build the catalog</text>
+<text x="484" y="564.2" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#142033">and application</text>
+<text x="744" y="530.2" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#142033">Connect workflows</text>
+<text x="744" y="564.2" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#142033">and agent access</text>
+<polyline points="454,546 473,546" fill="none" stroke="#142033" stroke-width="2"/>
+<polygon points="473,546 464.0,551.0 464.0,541.0" fill="#142033"/>
+<polyline points="714,546 733,546" fill="none" stroke="#142033" stroke-width="2"/>
+<polygon points="733,546 724.0,551.0 724.0,541.0" fill="#142033"/>
+<rect x="28" y="688" width="944" height="178" rx="14" fill="#fff8db"/>
+<rect x="28" y="688" width="8" height="178" rx="4" fill="#ffca28"/>
+<text x="54" y="755.6" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#142033">Existing</text>
+<text x="54" y="791.6" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#142033">operations</text>
+<text x="224" y="755.2" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#142033">Understand how</text>
+<text x="224" y="789.2" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#142033">work is done</text>
+<text x="484" y="755.2" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#142033">Automate B2C in</text>
+<text x="484" y="789.2" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#142033">the legacy system</text>
+<text x="744" y="755.2" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#142033">Integrate and</text>
+<text x="744" y="789.2" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#142033">improve operations</text>
+<polyline points="454,771 473,771" fill="none" stroke="#142033" stroke-width="2"/>
+<polygon points="473,771 464.0,776.0 464.0,766.0" fill="#142033"/>
+<polyline points="714,771 733,771" fill="none" stroke="#142033" stroke-width="2"/>
+<polygon points="733,771 724.0,776.0 724.0,766.0" fill="#142033"/>
+<polyline points="594,416 594,463" fill="none" stroke="#f04452" stroke-width="3"/>
+<polygon points="594,463 589.0,454.0 599.0,454.0" fill="#f04452"/>
+<text x="613" y="446.0" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#a52532">Shared definitions</text>
+<polyline points="852,688 852,641" fill="none" stroke="#2468f2" stroke-width="3"/>
+<polygon points="852,641 857.0,650.0 847.0,650.0" fill="#2468f2"/>
+<text x="36" y="921.4" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" fill="#4b5563">Activities overlap; these are not fixed calendar phases.</text>
+<rect x="28" y="969" width="944" height="229" rx="14" fill="#f5f7fb" stroke="#d9dfeb" stroke-width="2"/>
+<text x="54" y="1021.4" font-family="Arial, Helvetica, sans-serif" font-size="33" font-weight="700" fill="#142033">AI-assisted development</text>
+<text x="54" y="1068.6" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="400" fill="#142033">Human decisions and team communication</text>
+<text x="54" y="1115.6" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="400" fill="#142033">Work, decision and learning records</text>
+<text x="54" y="1162.6" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="400" fill="#142033">Relevant context retrieved with SQLite</text>
+</svg>

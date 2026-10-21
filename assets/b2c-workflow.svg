@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1140" viewBox="0 0 1000 1140" role="img" aria-labelledby="title desc">
+<title id="title">Order management, shipping and tracking</title><desc id="desc">Shopify and WooCommerce orders enter order management. Production instructions go to supplier Google Sheets. DHL provides label and tracking information. Shipment status changes trigger email through Brevo. Human operators review and act within the application.</desc>
+<rect width="1000" height="1140" fill="white"/>
+<text x="36" y="64.0" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#142033">From orders to delivery</text>
+<text x="36" y="108.8" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" fill="#142033">A workflow with human review and action</text>
+<rect x="36" y="150" width="430" height="90" rx="14" fill="#eef4ff" stroke="#2468f2" stroke-width="2"/>
+<text x="64" y="202.2" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#142033">Shopify</text>
+<rect x="534" y="150" width="430" height="90" rx="14" fill="#eef4ff" stroke="#2468f2" stroke-width="2"/>
+<text x="562" y="202.2" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#142033">WooCommerce</text>
+<polyline points="251,240 251,278 430,278 430,314" fill="none" stroke="#2468f2" stroke-width="3"/>
+<polygon points="430,314 425.0,305.0 435.0,305.0" fill="#2468f2"/>
+<polyline points="749,240 749,278 570,278 570,314" fill="none" stroke="#2468f2" stroke-width="3"/>
+<polygon points="570,314 565.0,305.0 575.0,305.0" fill="#2468f2"/>
+<rect x="36" y="314" width="928" height="390" rx="14" fill="#fff" stroke="#c9d4e5" stroke-width="2"/>
+<text x="62" y="357.4" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" fill="#2468f2">INTERNAL APPLICATION</text>
+<rect x="62" y="395" width="876" height="103" rx="14" fill="#eef4ff"/>
+<text x="88" y="438.8" font-family="Arial, Helvetica, sans-serif" font-size="31" font-weight="700" fill="#142033">Order management</text>
+<text x="88" y="477.8" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="400" fill="#142033">Shared catalog · order states · operator views</text>
+<rect x="62" y="558" width="408" height="112" rx="14" fill="#fff0f1"/>
+<text x="86" y="603.6" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#142033">Production instructions</text>
+<text x="86" y="642.4" font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="400" fill="#142033">Supplier order information</text>
+<rect x="530" y="558" width="408" height="112" rx="14" fill="#fff8db"/>
+<text x="554" y="603.6" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#142033">Shipping &amp; tracking</text>
+<text x="554" y="643.2" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#142033">Labels and parcel status</text>
+<polyline points="266,498 266,558" fill="none" stroke="#f04452" stroke-width="3"/>
+<polygon points="266,558 261.0,549.0 271.0,549.0" fill="#f04452"/>
+<polyline points="734,498 734,558" fill="none" stroke="#d09700" stroke-width="3"/>
+<polygon points="734,558 729.0,549.0 739.0,549.0" fill="#d09700"/>
+<rect x="36" y="788" width="434" height="108" rx="14" fill="#fff0f1" stroke="#f04452" stroke-width="2"/>
+<text x="60" y="835.2" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#142033">Supplier Google Sheets</text>
+<text x="60" y="873.2" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#142033">Production instructions</text>
+<rect x="530" y="788" width="434" height="108" rx="14" fill="#fff8db" stroke="#e0ab00" stroke-width="2"/>
+<text x="554" y="835.2" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#142033">DHL API</text>
+<text x="554" y="873.2" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#142033">Labels and tracking updates</text>
+<polyline points="266,670 266,788" fill="none" stroke="#f04452" stroke-width="3"/>
+<polygon points="266,788 261.0,779.0 271.0,779.0" fill="#f04452"/>
+<polyline points="710,670 710,788" fill="none" stroke="#d09700" stroke-width="3"/>
+<polygon points="710,788 705.0,779.0 715.0,779.0" fill="#d09700"/>
+<polyline points="758,788 758,670" fill="none" stroke="#d09700" stroke-width="3"/>
+<polygon points="758,670 763.0,679.0 753.0,679.0" fill="#d09700"/>
+<rect x="530" y="988" width="434" height="108" rx="14" fill="#eef4ff" stroke="#2468f2" stroke-width="2"/>
+<text x="554" y="1035.2" font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="700" fill="#142033">Brevo</text>
+<text x="554" y="1073.2" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#142033">Shipment-status emails</text>
+<polyline points="938,614 984,614 984,951 748,951 748,988" fill="none" stroke="#2468f2" stroke-width="3"/>
+<polygon points="748,988 743.0,979.0 753.0,979.0" fill="#2468f2"/>
+<text x="36" y="1005.6" font-family="Arial, Helvetica, sans-serif" font-size="27" font-weight="700" fill="#142033">Human-in-the-Loop</text>
+<text x="36" y="1048.2" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#142033">Operators review information</text>
+<text x="36" y="1082.2" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="400" fill="#142033">and take the required actions.</text>
+</svg>
