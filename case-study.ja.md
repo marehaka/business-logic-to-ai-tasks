@@ -4,6 +4,8 @@
 
 [Project Overview](README.ja.md) · [English](case-study.md) · 日本語
 
+[プロフィール](https://github.com/marehaka/marehaka/blob/main/README.ja.md) · [AI Agent Workflows](https://github.com/marehaka/ai-agent-workflows/blob/main/README.ja.md)
+
 アーティストにマーチャンダイズの制作・販売を提供するPrint-on-Demand（POD）サービスで、稼働中のレガシーシステムを分析し、新しいデータ基盤と社内アプリケーションを設計・実装している事例です。2025年9月からフリーランスとして担当しています。
 
 アーティストや商品を管理するだけでなく、商品として提供できる状態を整え、ショップからの受注を生産・サプライヤー・配送につなぐ業務を扱います。既存業務を動かしたまま、新基盤の開発・データ移行と、当面の業務を改善する自動化を並行して進めました。
@@ -119,7 +121,7 @@ PostgreSQL / Supabaseを基盤とするデータベースと、Next.js / TypeScr
 
 並行して、Agentが必要な時に必要な情報を参照し、作業に適した文脈を組み立てられる環境を作ってきました。機械が扱える構造を意識し、作業、決定と理由、未解決の問い、学び、再利用できる方法、繰り返しを避けたい失敗を記録しています。SQLiteによる知識検索は、この記録から関連する情報や議論の経緯を取り出すために使っています。
 
-業務Wikiが会社のビジネスロジックを共有するのに対し、この記録は開発中の判断と経験を継続して使うためのものです。オーケストレーション、知識・コンテクスト管理、ハーネスの設計と実践は、[Building and Running AI Agent Workflows](https://github.com/marehaka/ai-workflow-harness/blob/main/README.ja.md)で扱います。詳細な事例と新しいサンプルは改訂中です。
+業務Wikiが会社のビジネスロジックを共有するのに対し、この記録は開発中の判断と経験を継続して使うためのものです。オーケストレーション、知識・コンテクスト管理、ハーネスの設計と実践は、[Building and Running AI Agent Workflows](https://github.com/marehaka/ai-agent-workflows/blob/main/README.ja.md)で扱います。詳細な事例と新しいサンプルは改訂中です。
 
 ## 8. Current Focus
 

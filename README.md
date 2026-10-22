@@ -2,6 +2,8 @@
 
 English · [日本語](README.ja.md)
 
+[Profile](https://github.com/marehaka/marehaka) · [AI Agent Workflows](https://github.com/marehaka/ai-agent-workflows) · [Case Study](case-study.md)
+
 I am rebuilding the business systems of a print-on-demand service that produces and sells merchandise for artists. Since joining as a freelancer in September 2025, I have worked with AI agents on business analysis, the design and implementation of a catalog database and internal application, data migration, and business knowledge management.
 
 **My Contribution:** Business analysis, database and order-management design and implementation, migration, team communication  

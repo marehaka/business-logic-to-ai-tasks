@@ -4,6 +4,8 @@
 
 [Project Overview](README.md) · English · [日本語](case-study.ja.md)
 
+[Profile](https://github.com/marehaka/marehaka) · [AI Agent Workflows](https://github.com/marehaka/ai-agent-workflows)
+
 This is an ongoing project to analyze a running legacy system and design and implement a new data foundation and internal application for a print-on-demand service that produces and sells merchandise for artists. I have been responsible for this work as a freelancer since September 2025.
 
 The work extends beyond managing artists and products: it covers preparing products for sale and connecting shop orders to production, suppliers, and shipping. I worked on the new platform and data migration while keeping existing operations running and building automation to address immediate operational needs.
@@ -119,7 +121,7 @@ AI-assisted development has been part of the project from the beginning. I work 
 
 Alongside this, I have built an environment in which agents can retrieve the information they need when they need it and assemble context for the task. I structure work records, decisions and their reasoning, open questions, lessons, reusable methods, and mistakes to avoid in a form that machines can use. SQLite-based knowledge retrieval helps agents locate relevant records and the history of a discussion.
 
-The business wiki shares company-specific logic; these development records preserve decisions and experience for continued use. Orchestration, knowledge and context management, and harness design are covered in [Building and Running AI Agent Workflows](https://github.com/marehaka/ai-workflow-harness). The detailed case study and new examples are being revised.
+The business wiki shares company-specific logic; these development records preserve decisions and experience for continued use. Orchestration, knowledge and context management, and harness design are covered in [Building and Running AI Agent Workflows](https://github.com/marehaka/ai-agent-workflows). The detailed case study and new examples are being revised.
 
 ## 8. Current Focus
 

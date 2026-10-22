@@ -2,6 +2,8 @@
 
 [English](README.md) · 日本語
 
+[プロフィール](https://github.com/marehaka/marehaka/blob/main/README.ja.md) · [AI Agent Workflows](https://github.com/marehaka/ai-agent-workflows/blob/main/README.ja.md) · [Case Study](case-study.ja.md)
+
 アーティストにマーチャンダイズの制作・販売を提供するPrint-on-Demand（POD）サービスで、業務システムの再構築を担当しています。2025年9月からフリーランスとして参画し、既存業務の分析、カタログデータベースと社内アプリの設計・実装、データ移行、業務知識の整備をAIエージェントと進めています。
 
 **My Contribution:** 業務分析、データベース・受注管理の設計と実装、移行、チームへの説明と調整  
